@@ -1,7 +1,5 @@
-## Hi there 👋
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:bb9af7&height=180&section=header&text=Hi%2C%20I'm%20Myrka&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c4b5fd,100:f9a8d4&height=180&section=header&text=Hi%2C%20I'm%20Myrka&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 </div>
 
 ### About Me
@@ -16,11 +14,11 @@ I'm an **Emerging Software Engineer** focused on building clean, object-oriented
 ### Tech Stack & Tools
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" alt="IntelliJ IDEA" />
+  <img src="https://img.shields.io/badge/Java-c4b5fd?style=for-the-badge&logo=openjdk&logoColor=2e1065" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-fbcfe8?style=for-the-badge&logo=python&logoColor=831843" alt="Python" />
+  <img src="https://img.shields.io/badge/Git-fed7aa?style=for-the-badge&logo=git&logoColor=7c2d12" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-e2e8f0?style=for-the-badge&logo=github&logoColor=1e293b" alt="GitHub" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-ddd6fe?style=for-the-badge&logo=intellij-idea&logoColor=2e1065" alt="IntelliJ IDEA" />
 </p>
 
 ---
@@ -28,6 +26,6 @@ I'm an **Emerging Software Engineer** focused on building clean, object-oriented
 ### GitHub Activity
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=myrkagonzales&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myrkagonzales&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=myrkagonzales&show_icons=true&theme=pastel&hide_border=true&include_all_commits=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myrkagonzales&layout=compact&theme=pastel&hide_border=true" />
 </div>
