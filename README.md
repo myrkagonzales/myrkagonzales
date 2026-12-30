@@ -4,7 +4,7 @@
 
 ## About Me
 
-I'm an **Emerging Software Engineer** building my skills in Java and backend development. Through the Java Focus Academy, I've expanded my understanding of object-oriented programming, databases, APIs, and application development. I enjoy learning how different technologies work together to bring applications to life and applying those concepts through hands-on projects.
+I'm a **Software Engineer** building my skills in Java and backend development. Through the Java Focus Academy, I've expanded my understanding of object-oriented programming, databases, APIs, and application development. I enjoy learning how different technologies work together to bring applications to life and applying those concepts through hands-on projects.
 
 - 🌱 **Currently learning:** Java, Spring Boot, REST APIs, SQL, and backend development.
 - 💻 **Working with:** Java, MySQL, Spring Boot, and object-oriented programming.
